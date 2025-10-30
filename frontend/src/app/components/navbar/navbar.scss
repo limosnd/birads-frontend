@@ -1,0 +1,49 @@
+.Navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d2bd96;
+  padding: 18px 30px;
+  border-bottom: 1px solid #ccc;
+  z-index: 1000;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+.Navbar a {
+  font-family: "Merriweather", serif;
+  font-weight: 500;
+  font-size: 17px;
+  color: #333;
+  text-decoration: none;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: color 0.3s, font-size 0.3s;
+}
+
+.Navbar a:hover {
+  color: #000000;
+  font-size: 16px;
+}
+
+.back-button-fixed {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+  z-index: 999;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
